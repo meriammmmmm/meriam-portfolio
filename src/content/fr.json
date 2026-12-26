@@ -1,0 +1,343 @@
+{
+  "ui": {
+    "brand": {
+      "name": "Meriam Mhadhbi",
+      "codeFile": "meriam.js"
+    },
+    "meta": {
+      "title": "Meriam Mhadhbi | Portfolio"
+    },
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "projects": "Projets",
+      "resume": "CV",
+      "toDark": "Passer en mode sombre",
+      "toLight": "Passer en mode clair",
+      "language": "Langue"
+    },
+    "home": {
+      "eyebrow": "Développeuse front-end",
+      "title": "Bonjour, je suis Meriam Mhadhbi",
+      "blurb": "Plus de 4 ans à concevoir des interfaces web responsives et performantes avec React, Next.js et TypeScript.",
+      "viewWork": "Voir mes projets",
+      "downloadCV": "Télécharger le CV",
+      "role1": "Développeuse logiciel",
+      "role2": "Développeuse front-end",
+      "available": "Disponible pour un poste",
+      "photoAlt": "Meriam Mhadhbi",
+      "codeStack": "React / Next.js",
+      "codeStatus": "Ouverte aux opportunités"
+    },
+    "home2": {
+      "ctaTitle": "Travaillons ensemble",
+      "ctaSub": "Je suis ouverte aux postes front-end et aux missions freelance. Le plus rapide est de m'écrire par e-mail — ou de me retrouver via les liens ci-dessous.",
+      "ctaButton": "Me contacter"
+    },
+    "about": {
+      "skillsTitleA": "Compétences ",
+      "skillsTitleB": "professionnelles"
+    },
+    "resume": {
+      "eyebrow": "Curriculum vitae",
+      "title": "CV",
+      "sub": "Consultez-le ci-dessous, ou téléchargez le PDF pour en garder une copie.",
+      "download": "Télécharger le CV",
+      "loading": "Chargement du CV…",
+      "error": "Le CV n'a pas pu s'afficher — utilisez le bouton de téléchargement ci-dessus.",
+      "prevPage": "Page précédente",
+      "nextPage": "Page suivante",
+      "pageLabel": "Page",
+      "pageOf": "sur"
+    },
+    "projects": {
+      "eyebrow": "Portfolio",
+      "titleA": "Mes derniers ",
+      "titleB": "projets",
+      "sub": "Une sélection de plateformes et de produits que j'ai conçus et livrés.",
+      "filterLabel": "Filtrer les projets",
+      "all": "Tous"
+    },
+    "type": {
+      "Professional": "Professionnel",
+      "Personal": "Personnel"
+    },
+    "card": {
+      "caseStudy": "Étude de cas",
+      "visit": "Visiter"
+    },
+    "detail": {
+      "back": "Tous les projets",
+      "projectPrefix": "Projet ",
+      "projectSuffix": "",
+      "visitSite": "Visiter le site",
+      "moreScreens": "Autres écrans",
+      "overview": "Aperçu",
+      "whatIBuilt": "Ce que j'ai réalisé",
+      "techStack": "Stack technique",
+      "nextProject": "Projet suivant",
+      "role": "Rôle",
+      "year": "Année",
+      "type": "Type",
+      "builtAt": "Réalisé chez",
+      "screenshotAlt": "capture d'écran"
+    },
+    "footer": {
+      "tagline": "Développeuse front-end · Tunisie · ©"
+    },
+    "x": {
+      "github": "GitHub",
+      "skillHint": "Choisissez une compétence pour mettre en avant les projets concernés.",
+      "close": "Fermer",
+      "prev": "Projet précédent",
+      "next": "Projet suivant",
+      "skip": "Aller au contenu",
+      "more": "Aussi dans ma boîte à outils"
+    },
+    "me": {
+      "title": "Je développe le front-end de plateformes d'éducation, de recrutement et de gestion.",
+      "work": [
+        "Chez Softylines, j'ai conçu les interfaces d'",
+        "un éditeur de documents collaboratif en temps réel",
+        " et de ",
+        "la plateforme scolaire nationale de Mauritanie",
+        ", aux côtés de designers, de développeurs back-end et de QA."
+      ],
+      "cycle": "J'interviens sur tout le cycle de livraison : collaboration UI/UX, architecture front-end, performances et intégration d'API.",
+      "self": "Je suis tombée amoureuse de la programmation et j'apprends encore quelque chose de nouveau chaque jour.",
+      "figures": [
+        [
+          "4+",
+          "ans d'expérience"
+        ],
+        [
+          "10+",
+          "projets livrés"
+        ],
+        [
+          "Sousse",
+          "Tunisie, ouverte au télétravail"
+        ]
+      ],
+      "path": "Expérience et formation",
+      "now": "aujourd'hui",
+      "jobs": [
+        {
+          "from": 2023,
+          "to": 0,
+          "title": "Développeuse front-end",
+          "org": "Softylines, Sousse",
+          "notes": [
+            "Plateformes d'éducation, de recrutement et de gestion, livrées en sprints Agile",
+            "Bibliothèques de composants réutilisables et design systems partagés",
+            "Optimisation des performances de tableaux de bord riches en données",
+            "Développement assisté par IA pour livrer plus vite des fonctionnalités full-stack"
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2023,
+          "title": "Stagiaire développeuse full-stack",
+          "org": "Softylines, Sousse",
+          "notes": [
+            "Formation sur toute la stack avec de vrais projets clients, puis spécialisation en front-end"
+          ]
+        },
+        {
+          "from": 2022,
+          "to": 2025,
+          "title": "Licence en technologies numériques",
+          "org": "Horizon School of Digital Technologies, Sousse",
+          "notes": []
+        }
+      ],
+      "stacks": [
+        [
+          "Stack quotidienne",
+          [
+            "React",
+            "Next.js",
+            "TypeScript"
+          ]
+        ],
+        [
+          "Également",
+          [
+            "Node.js",
+            "React Native",
+            "Docker"
+          ]
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "role": {
+      "Frontend Developer": "Développeuse front-end",
+      "Frontend Developer — maintenance": "Développeuse front-end — maintenance",
+      "Design, build and operations": "Design, développement et exploitation"
+    },
+    "year": {
+      "2024 — present": "2024 — aujourd'hui"
+    },
+    "type": {
+      "Professional": "Professionnel",
+      "Personal": "Personnel"
+    },
+    "linkLabel": {
+      "Visit (admin login)": "Visiter (connexion admin)"
+    }
+  },
+  "projects": {
+    "rh-recruitment": {
+      "summary": "Une plateforme de recrutement où les entreprises publient offres et stages, et où les candidats déposent leurs candidatures.",
+      "overview": "Une plateforme de recrutement complète qui permet aux entreprises de publier des offres d'emploi et de stage et de gérer les candidatures reçues, pendant que les candidats consultent les annonces et postulent depuis un compte unique.",
+      "highlights": [
+        "Développement de la plateforme de bout en bout avec React et Next.js",
+        "Revue d'architecture et contrôle de la qualité du code côté front-end",
+        "Optimisation des performances sur l'ensemble de l'implémentation React et Next.js"
+      ]
+    },
+    "softydinner": {
+      "summary": "Réservation de repas en entreprise — réserver à l'avance, réduire l'attente et limiter le gaspillage alimentaire.",
+      "overview": "Une solution numérique pour la restauration d'entreprise. Les employés réservent leurs repas à l'avance, ce qui raccourcit les files d'attente au service et donne à la cuisine des chiffres précis, donc moins de nourriture jetée.",
+      "highlights": [
+        "Conception et développement de l'interface du tableau de bord d'administration",
+        "Gestion des menus — plats principaux et accompagnements, avec notes et avis",
+        "Planning hebdomadaire des dîners avec le nombre de réservations par jour",
+        "Tableaux de réservations et de notes avec filtrage par date et pagination",
+        "Base de code claire et facile à maintenir, en React et TypeScript"
+      ]
+    },
+    "annodoc": {
+      "summary": "Une plateforme PDF moderne avec collaboration en temps réel, outils d'annotation intuitifs et partage simple.",
+      "overview": "Annodoc va au-delà d'un éditeur PDF classique : les équipes annotent ensemble en temps réel, commentent directement sur le document et le partagent sans passer par l'e-mail.",
+      "highlights": [
+        "Développement de la landing page avec un design épuré et responsive",
+        "Section tarifs avec bascule mensuel / annuel et calcul de l'économie en direct",
+        "Carrousel de témoignages et FAQ pour le site vitrine",
+        "Formulaire de contact avec champs société, e-mail, téléphone et message",
+        "Thèmes clair et sombre, plus un sélecteur de langue",
+        "Intégration de la couche de gestion de contenu"
+      ]
+    },
+    "star-business": {
+      "summary": "Cabinet de conseil accompagnant entrepreneurs et startups dans la création et la gestion d'entreprise aux Émirats arabes unis.",
+      "overview": "Une plateforme de conseil qui simplifie la création et la gestion d'une entreprise aux Émirats arabes unis : réglementation locale, constitution de société et accompagnement opérationnel continu.",
+      "highlights": [
+        "Conception et développement de la landing page avec une mise en page moderne et responsive",
+        "Intégration de Strapi pour que l'équipe gère elle-même le contenu",
+        "Travail SEO sur l'ensemble des pages vitrines"
+      ]
+    },
+    "ostedhy": {
+      "summary": "Des cours en direct interactifs pour tous les niveaux, assurés par des enseignants qualifiés et expérimentés.",
+      "overview": "Une plateforme éducative où les élèves échangent directement avec leurs enseignants via un système d'apprentissage et de suivi de progression, du secondaire jusqu'à la préparation au baccalauréat et aux écoles d'ingénieurs.",
+      "highlights": [
+        "Trois interfaces distinctes — élève, enseignant et administration — sur un même langage de design, plus la landing page publique",
+        "Catalogue de matières avec progression par élève, nombre de chapitres et durée, tunnel d'achat et portefeuille de points",
+        "Calendrier hebdomadaire des sessions en direct : les élèves les consultent, les réservent et les rejoignent",
+        "Formules d'abonnement avec paliers mensuel, 3 mois et 12 mois",
+        "Espace enseignant pour publier chapitres et vidéos, filtrés par classe et matière, avec un tableau de bord des sessions récentes",
+        "Tables d'administration sur plus de 31 000 fiches élèves : recherche, filtres, colonnes configurables, export CSV et pagination côté serveur",
+        "Tableau de bord des revenus ventilés par matière, enseignant, chapitre et classe, sur n'importe quel mois ou année",
+        "Prise en charge complète du français, de l'arabe et de l'anglais, mise en page de droite à gauche incluse"
+      ]
+    },
+    "imtiyaz-academy": {
+      "summary": "Plateforme mauritanienne diffusant les programmes nationaux en ligne : cours, exercices et évaluations.",
+      "overview": "Une plateforme d'apprentissage numérique qui met le programme national mauritanien en ligne — cours détaillés, exercices interactifs et évaluations régulières, dans un environnement souple et sécurisé.",
+      "highlights": [
+        "Développement de la landing page et des interfaces élève, enseignant et administration sur un langage de design commun",
+        "Interface pensée d'abord en arabe, avec mise en page complète de droite à gauche, plus une version française pour les enseignants",
+        "Accueil élève réunissant calendrier mensuel, statistiques de temps d'étude et de progression, et abonnements arrivant à échéance",
+        "Cartes de matières affichant la progression par thème, les heures de contenu et les dates de fin d'abonnement",
+        "Portefeuille payant via les banques locales mauritaniennes — Masrvi, Bankily et Sedad — avec historique de recharge et de virement",
+        "Espace enseignant pour publier chapitres et vidéos par classe, avec un tableau de bord des sessions récentes et de la présence",
+        "Back-office pour les élèves, enseignants et administrateurs, avec recherche, filtres, colonnes configurables et export CSV",
+        "Section finances couvrant transactions, paiements, remboursements et part de revenus par enseignant"
+      ]
+    },
+    "we-quizz": {
+      "summary": "Création de quiz pour les enseignants — des évaluations qui captivent les élèves et approfondissent la compréhension.",
+      "overview": "Un créateur de quiz pour les enseignants : concevoir des évaluations rapidement, garder les élèves engagés et vérifier la compréhension plutôt que la mémorisation.",
+      "highlights": [
+        "Parcours de création en trois étapes — construire le quiz, définir les résultats, publier — avec un éditeur de texte enrichi pour les questions",
+        "Types de questions variés : choix multiples, texte à trous et diapositives d'instruction, chacun avec ses points, son minuteur et ses indices",
+        "Arrière-plans thématiques et aperçu du lecteur en direct, pour que l'enseignant voie exactement ce que verront les élèves",
+        "Paliers de score associant chaque plage de résultats à son propre message et à son image",
+        "Bibliothèque de dossiers imbriqués pour organiser les quiz par classe et matière, avec filtres et favoris",
+        "Tableau de bord propriétaire suivant quiz publiés et brouillons, tentatives mensuelles, meilleurs enseignants et quiz par matière",
+        "Table des tentatives listant chaque quiz avec son identifiant de partage, sa note et son nombre de tentatives, paginée sur des centaines de pages"
+      ]
+    },
+    "softy-skills": {
+      "summary": "Formation pratique au développement web, construite autour des compétences réellement demandées sur le marché.",
+      "overview": "Une plateforme de formation proposant des cours pratiques de développement web, pensée pour que les étudiants comprennent les concepts en profondeur tout en acquérant les compétences que le marché de l'emploi réclame vraiment.",
+      "highlights": [
+        "Interfaces responsives sur l'ensemble du site vitrine — accueil, cours, bootcamps, ressources et à propos",
+        "Carrousel pleine largeur des parcours — développement web, test logiciel, front-end — chaque panneau avec son propre appel à l'action",
+        "Carrousel de bootcamps associant la description du cours au contenu appris, aux compétences acquises et au tarif mensuel",
+        "Section comparative opposant Softy Skills aux autres organismes, point par point",
+        "Inscription à la newsletter avec nom, e-mail et champ téléphone tunisien",
+        "Bandeau d'annonce pour les promotions en cours, au-dessus de la navigation flottante",
+        "Contenu géré via Strapi pour que l'équipe publie cours et bootcamps sans redéploiement"
+      ]
+    },
+    "softyword": {
+      "summary": "Un éditeur de texte collaboratif en temps réel : texte enrichi, import/export PDF et Word, dictée vocale et correction orthographique multilingue.",
+      "overview": "Un éditeur de texte collaboratif en temps réel. Plusieurs personnes éditent le même document simultanément, avec texte enrichi complet, import et export PDF et Word, saisie vocale et correction orthographique multilingue. L'éditeur web, l'API, l'application mobile et le langage de design vivent dans une seule base de code, pour la cohérence et la performance.",
+      "highlights": [
+        "Édition collaborative en temps réel bâtie sur TipTap et Yjs, avec présence en direct et partage",
+        "Ruban complet façon Word — contrôles de police, paragraphe et styles sur les onglets Accueil, Insertion, Mise en page, Références et Révision",
+        "Import et export PDF et Word, plus la dictée vocale",
+        "Correction orthographique multilingue, avec suivi des modifications activable par document",
+        "Galerie de modèles professionnels prêts à l'emploi — propositions, rapports, communiqués de presse, newsletters, études de cas, CV",
+        "Espace documents avec vues grille et liste, favoris, filtres, partagés avec moi, corbeille et quota de stockage",
+        "Comptes et organisations, pour qu'un espace de travail réunisse plusieurs membres",
+        "Interface entièrement traduite, en français et en anglais",
+        "Web, API, mobile et design system unifiés dans un seul monorepo"
+      ]
+    },
+    "chichkhan": {
+      "summary": "Back-office d'une chaîne de cafés et restaurants — menus, produits, commandes, tarifs de livraison, coupons et avis, sur plus de 180 articles.",
+      "overview": "La plateforme d'administration d'une chaîne de cafés et restaurants : menus, catalogue produits, articles recommandés, commandes, tarifs de livraison, moyens de paiement, remises, coupons, bannières et avis clients, pour plus de 180 produits.",
+      "highlights": [
+        "Correction d'anomalies d'interface, de fonctionnement et d'intégration dans tout le back-office",
+        "Saisie bilingue de bout en bout — chaque catégorie et chaque produit porte un nom et une description en arabe et en français",
+        "Catalogue de plus de 180 produits sur 19 pages, chacun avec images, catégorie, description et bascule de disponibilité",
+        "File de commandes affichant type de livraison, client, adresse, moyen de paiement, prix et statut, avec livreur affecté",
+        "Gestion des livreurs avec état de disponibilité et de vérification pour chacun",
+        "Répertoire de plus de 100 comptes clients avec recherche, statut de vérification et rôle",
+        "Revue de code, dépannage et optimisation pour la stabilité et la fiabilité"
+      ]
+    },
+    "mery-rose": {
+      "summary": "Une boutique de mode d'occasion et de friperie que je conçois, développe et gère moi-même — collections sélectionnées, favoris, panier et comptes.",
+      "overview": "Ma propre boutique de mode d'occasion et de friperie. J'en assure le design, le développement et la gestion quotidienne : sélection de chaque collection, photographie des pièces et sortie d'une nouvelle collection chaque semaine.",
+      "highlights": [
+        "Marque et boutique conçues de zéro — logo, palette et typographie",
+        "Sortie hebdomadaire annoncée par un compte à rebours en bandeau, avec un carrousel Nouveautés sur la page d'accueil",
+        "Grille boutique où chaque pièce affiche sa marque, sa taille, son état et son prix en dinar tunisien",
+        "Fenêtre d'aperçu produit avec carrousel photo, guide des tailles, notes d'état, couleur et matière, et onglets Détails, Mesures et Entretien",
+        "Essayage virtuel pour voir la pièce portée avant d'acheter",
+        "Favoris, panier et comptes clients",
+        "Chaque article photographié, mesuré et décrit par moi — des pièces uniques, donc aucune fiche n'est réutilisée"
+      ]
+    },
+    "headbutt-barcelona": {
+      "summary": "Boutique de maillots de football née à Barcelone — des maillots d'exception, des histoires intemporelles et l'énergie des jours de match livrée chez vous.",
+      "overview": "Headbutt Barcelona est une boutique de maillots de football née dans la ville qui vit et respire ce sport. Des maillots d'exception, des histoires intemporelles et l'énergie des jours de match livrées chez vous. Une sélection faite dans les rues d'El Raval et du Gòtic, pour les passionnés de football.",
+      "highlights": [
+        "Plateforme e-commerce complète avec catalogue, panier et paiement sécurisé",
+        "Carrousel d'accueil présentant l'histoire de la marque et les collections vintage",
+        "Recherche avancée par joueur, club et type de maillot",
+        "Fiches produit avec état détaillé, guide des tailles et vérification d'authenticité",
+        "Section Community Fits : supporters et street style à travers Barcelone, avec intégration Instagram",
+        "Livraison gratuite dès 100 €, sélection barcelonaise et retours faciles sous 30 jours",
+        "Design responsive optimisé pour l'achat sur mobile et ordinateur",
+        "Intégration de Google Reviews affichant une note de 4,9 par plus de 152 clients"
+      ]
+    }
+  }
+}

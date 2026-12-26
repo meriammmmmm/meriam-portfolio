@@ -1,0 +1,197 @@
+[
+  {
+    "slug": "rh-recruitment",
+    "title": "RH Recruitment",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2023",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Material-UI",
+      "Node.js"
+    ],
+    "demoLink": "https://recruitment.softylines.com/"
+  },
+  {
+    "slug": "softydinner",
+    "title": "SoftyDinner",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2023",
+    "stack": [
+      "React",
+      "TypeScript",
+      "SCSS",
+      "MongoDB"
+    ],
+    "demoLink": "https://softydinner.softylines.com/dashboard/user/users"
+  },
+  {
+    "slug": "annodoc",
+    "title": "Annodoc",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2023",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "SCSS",
+      "i18n"
+    ],
+    "demoLink": "https://annodoc.com/"
+  },
+  {
+    "slug": "star-business",
+    "title": "Star Business",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2024",
+    "stack": [
+      "Next.js",
+      "Strapi",
+      "SCSS",
+      "SEO",
+      "i18n"
+    ],
+    "demoLink": "https://star-business.net/en"
+  },
+  {
+    "slug": "ostedhy",
+    "title": "Ostedhy",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2024 — present",
+    "stack": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "SCSS",
+      "Strapi",
+      "Firebase",
+      "i18n"
+    ],
+    "demoLink": "https://ostedhy.com/"
+  },
+  {
+    "slug": "imtiyaz-academy",
+    "title": "Imtiyaz Academy",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2025 — 2026",
+    "stack": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "SCSS",
+      "Strapi",
+      "Node.js",
+      "i18n"
+    ],
+    "demoLink": "https://imtiyazacademy.com/"
+  },
+  {
+    "slug": "we-quizz",
+    "title": "We Quizz",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "stack": [
+      "Next.js",
+      "MongoDB",
+      "TypeScript"
+    ],
+    "demoLink": "https://wequizz.com/"
+  },
+  {
+    "slug": "softy-skills",
+    "title": "Softy Skills",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2023",
+    "stack": [
+      "Next.js",
+      "Strapi",
+      "TypeScript",
+      "SCSS",
+      "React"
+    ],
+    "demoLink": "https://softyskills.com/"
+  },
+  {
+    "slug": "softyword",
+    "title": "SoftyWord",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer",
+    "year": "2026",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "TipTap",
+      "Yjs",
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+      "Flutter",
+      "Docker",
+      "Nx",
+      "GitLab CI/CD"
+    ],
+    "demoLink": "https://softy-word-hm.softylines.com/"
+  },
+  {
+    "slug": "chichkhan",
+    "title": "Chichkhan",
+    "type": "Professional",
+    "company": "Softylines",
+    "role": "Frontend Developer — maintenance",
+    "year": "2026",
+    "stack": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Material-UI",
+      "REST APIs"
+    ],
+    "demoLink": "https://chichkhan.softylines.com/login",
+    "linkLabel": "Visit (admin login)"
+  },
+  {
+    "slug": "headbutt-barcelona",
+    "title": "Headbutt Barcelona",
+    "type": "Professional",
+    "company": "Barcelona Client",
+    "role": "Full-stack Developer",
+    "year": "2026",
+    "stack": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "E-commerce"
+    ],
+    "demoLink": "https://football-e-commerce-bay.vercel.app/"
+  },
+  {
+    "slug": "mery-rose",
+    "title": "Mery Rose",
+    "type": "Personal",
+    "role": "Design, build and operations",
+    "stack": [
+      "Personal project"
+    ],
+    "demoLink": "https://meryrose.me/"
+  }
+]
